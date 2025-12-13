@@ -32,5 +32,5 @@ def main():
             print(f"Поздравляем! Вы угадали число {secret} за {attempts} попыток.")
             break
 
-if name == "main":
+if __name__ == "__main__":
     main()
